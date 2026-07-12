@@ -1,0 +1,3 @@
+- [x] 1 implement greet
+- [x] 1.1 add src/greet.js exporting greet() returning "hello" _Requirements: 1.1_
+- [x] 1.2* add test/greet.test.js asserting greet()==="hello" [req:1.1] _Requirements: 1.1_

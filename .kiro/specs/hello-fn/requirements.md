@@ -1,0 +1,1 @@
+- 1.1 WHEN greet() is called THE SYSTEM SHALL return the string "hello".

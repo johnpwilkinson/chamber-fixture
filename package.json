@@ -1,0 +1,1 @@
+{"name":"runner-fixture","scripts":{"test":"node --test"}}
