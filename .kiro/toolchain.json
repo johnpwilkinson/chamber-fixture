@@ -1,0 +1,1 @@
+{ "mech": { "test": "node test/selftest.mjs" } }
